@@ -1,3 +1,3 @@
-# EventStockR
+# EventStockR (Dev)
 
-Gebaute App. Der Quellcode liegt in einem privaten Repo.
+Gebaute Testumgebung. Der Quellcode liegt in einem privaten Repo.
