@@ -1,0 +1,1 @@
+const o=["approved","in_transport","delivered"];function d(e,i=[],r=[]){if(!e)return 0;const s=t=>t.reduce((n,a)=>n+(a.quantity||0),0);return(e.warehouse_stock||0)-s(i.filter(t=>t.product_id===e.id&&o.includes(t.status)))-s(r.filter(t=>t.product_id===e.id&&t.status!=="returned"))}const u=(e,i,r)=>i<=(e.reorder_point??r);export{d as a,u as i};
