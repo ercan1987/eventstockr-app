@@ -1,1 +1,0 @@
-import{j as t,p as o,t as r}from"./index-DVQazeNM.js";import{T as s}from"./Tour-DU1v0zCy.js";import"./Sign-DTInE4gr.js";import"./data-Bk8TkHJg.js";import"./tour-CcdxuaQd.js";import"./units-Hckw9i8j.js";function a(){return t.jsx(s,{title:o()==="booth"?r("Lieferungen"):r("Touren")})}export{a as default};

@@ -1,1 +1,0 @@
-import{r as a}from"./index-DVQazeNM.js";const n=s=>{const e=window.matchMedia(s),r=t=>(e.addEventListener("change",t),()=>e.removeEventListener("change",t));return()=>a.useSyncExternalStore(r,()=>e.matches)},c=n("(min-width: 1024px)"),h=n("(max-width: 639px)");export{c as a,h as u};
